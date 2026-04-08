@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background: white;
+    color: black;
+    transition: 0.3s;
+}
+
+.dark {
+    background: black;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.bar {
+    background: gray;
+    margin: 5px;
+    padding: 10px;
+}
+
+.card {
+    border: 1px solid gray;
+    margin: 10px;
+    padding: 10px;
+}
